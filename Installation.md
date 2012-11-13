@@ -11,7 +11,7 @@ Note that for this to work in virtual machine, you probably will want to compile
 
 Compiling
 ---------
-To compile, just say 'make', and it'll do it's magic. It shouldn't emit warnings or errors. If it does, please [open an issue](issues).
+To compile, just say 'make', and it'll do it's magic. It shouldn't emit warnings or errors. If it does, please [open an issue](../issues).
 
 Installing
 ----------
