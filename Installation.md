@@ -7,7 +7,7 @@ To install this software, you are going to need a C compiler, librt.so, libpcap.
 
 You can choose whether your setup uses VLANs or not, by removing the -DHAS_VLAN=1 from Makefile. If this is removed, it will not support or require 802.1q encapsulation. 
 
-Note that for this to work in virtual machine, you probably will want to compile it without vlan support, and use it in [routed mode](wiki/usage#routed_mode).
+Note that for this to work in virtual machine, you probably will want to compile it without vlan support, and use it in [routed mode](usage#routed_mode).
 
 Compiling
 ---------
